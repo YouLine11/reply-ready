@@ -5,7 +5,7 @@
 Paste a health claim forwarded to you. Reply Ready checks the text against a small, manually checked, dated index of 9 claims (sources checked 27 Dec 2026) and gives you a reply you can actually send: fact first, myth once, a concrete source, and a tone that fits the relationship. Spanish first; English toggle.
 
 **Live demo (static host):** https://reply-ready.surge.sh/ — live, HTTP 200; the deployed static files are byte-identical to this repository.  
-**Public code repository:** https://reply-ready.surge.sh/repo.git/ — clone with `git clone https://reply-ready.surge.sh/repo.git`; full source, tests and evidence.  
+**Public code:** https://github.com/YouLine11/reply-ready (GitHub) · mirror https://reply-ready.surge.sh/repo.git/ — clone the mirror with `git clone https://reply-ready.surge.sh/repo.git`; full source, tests and evidence.  
 **Film:** `demo/pitch-v2.mp4` — 58.77 s, 1920×1080, synthetic voice disclosed; the end card shows the live demo.
 
 ![Reply Ready desktop screenshot](demo/reply-ready-desktop.png)

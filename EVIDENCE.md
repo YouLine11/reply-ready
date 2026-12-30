@@ -1,4 +1,4 @@
-# Reply Ready — evidence file (as of 2026-12-30 16:20 CET)
+# Reply Ready — evidence file (as of 2026-12-30 22:15 CET)
 
 ## Built
 
@@ -32,7 +32,7 @@
 - **No participant pilot has run.** No student or peer has used the app in a consented test. No utilization, comprehension or behaviour-change numbers exist.
 - **No learning outcome is claimed.** The hypothesis is that a sourced reply in the right register is easier to send and less likely to escalate than a bare correction. That is a hypothesis for a small pilot, not a result.
 - **No classroom data.** No teacher has run the kit yet.
-- **Live URL:** https://reply-ready.surge.sh/ — **live, HTTP 200** on Surge. The chat-first rebuild (23 Node + 33 browser checks) is deployed and was proven byte-identical to the public repository on 30 Dec 2026 (SHA-256 parity: index.html, src/app.js, src/matcher.js, src/replies.js, styles.css, data/claims.js, evidencia.html, and the film). Public code repository: https://reply-ready.surge.sh/repo.git/ (Git over HTTP; clone it to inspect the full source). No GitHub remote is available.
+- **Live URL:** https://reply-ready.surge.sh/ — **live, HTTP 200** on Surge. The chat-first rebuild (23 Node + 33 browser checks) is deployed and was proven byte-identical to the public repository on 30 Dec 2026 (SHA-256 parity: index.html, src/app.js, src/matcher.js, src/replies.js, styles.css, data/claims.js, evidencia.html, and the film). GitHub repository: https://github.com/YouLine11/reply-ready. Surge Git mirror: https://reply-ready.surge.sh/repo.git/ (Git over HTTP; clone it to inspect the full source).
 - **Pitch video (current film):** `demo/pitch-v2.mp4` — 58.77 s, 1920x1080, 30 fps, H.264/AAC, 8 burned-in Spanish captions, 2,605,341 bytes, SHA-256 007713DF0C5610899EF98074F2F9DB61FA6CC6A98C37383E734D28B24D6B545D. It uses real captures of the rebuilt UI plus designed cards and a **disclosed synthetic scratch voice** (Edge `en-US-AvaNeural`). The end card and captions show the live demo URL; this cut is within the 3-minute Devpost limit.
 
 ## Research basis used in the product

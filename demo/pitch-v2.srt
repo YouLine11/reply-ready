@@ -33,5 +33,5 @@ n = 0 classroom pilot. No learning data. No runtime LLM.
 8
 00:00:49,542 --> 00:00:58,422
 No reenvíes el bulo. Responde. Three replies. One source. No guessing.
-Link pending verification.
+Live demo: reply-ready.surge.sh.
 

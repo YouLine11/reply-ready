@@ -1,0 +1,174 @@
+{
+  "at": "2026-12-28T14:35:58.784Z",
+  "url": "http://127.0.0.1:49189",
+  "checks": [
+    {
+      "name": "landing opens on the product, not a hero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "a real claim is already checked on first paint",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the reply is visible without a click",
+      "pass": true,
+      "detail": "Lo he mirado y entiendo que parezcan inofensivos, pero la mayoría de los vapeado"
+    },
+    {
+      "name": "default register is a natural, personal reply",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all nine sample chips are present and distinct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the source drawer shows source, organisation and provenance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the date is not printed twice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "there are exactly three registers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reply uses the legible body face, not the display face",
+      "pass": true,
+      "detail": "\"Atkinson Hyperlegible\", Archivo, Arial, sans-serif"
+    },
+    {
+      "name": "screen uses the acid chat identity, not cream serif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the self-hosted display font is loaded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "short register keeps the fact and source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "direct register is a different authored reply",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one click copies the reply with no confirmation detour",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the reply is editable and the edit is copied",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "share falls back to copy when the browser has no share sheet",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "English toggle translates the page, claim and reply",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Spanish toggle returns to Spanish",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the true claim gets a Verdadero verdict",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "a true statement that denies the myth is not called the myth",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the denial state lets the user see the circulating claim and verdict",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "the lemon-water sample gives a False verdict and Maldita source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "a single keyword asks which claim is meant",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "choosing a candidate shows the verdict",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown input gets no verdict and a safe source-asking reply",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown input links to Spanish fact-checkers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "self-harm language shows human help, not a verdict",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile layout has no horizontal overflow",
+      "pass": true,
+      "detail": "375 vs 390"
+    },
+    {
+      "name": "mobile first paint still shows a checked example",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile energy-drink result renders the verdict and reply",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile short register keeps the fact and date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile still has no horizontal overflow after a result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no uncaught browser errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "passed": 33,
+  "failed": 0
+}

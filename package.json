@@ -1,0 +1,14 @@
+{
+  "name": "reply-ready",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reply Ready: a calm, sourced reply to a health rumour in your chat",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

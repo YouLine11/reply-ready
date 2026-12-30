@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pega un bulo de salud. Reply Ready lo compara con una base revisada y fechada, y te da una respuesta lista para enviar.">
+  <title>Reply Ready — pega el mensaje, copia la respuesta</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Saltar al contenido</a>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Reply Ready, inicio">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span><strong>Reply Ready</strong><small data-i18n="brandTag">Una respuesta lista para tu chat</small></span>
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="metodo.html" data-i18n="navMethod">Método</a>
+      <a href="kit.html" data-i18n="navKit">Kit de aula</a>
+      <a href="evidencia.html" data-i18n="navEvidence">Evidencia</a>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" id="langEs" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" id="langEn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app" class="app">
+    <div class="board-head">
+      <div>
+        <p class="eyebrow" data-i18n="eyebrow">Para cuando alguien te reenvía un bulo de salud</p>
+        <h1><span data-i18n="heroLine1">No reenvíes el bulo.</span> <span class="accent" data-i18n="heroLine2">Responde.</span></h1>
+      </div>
+      <p class="privacy-pill" data-i18n="privacyPill">Solo texto · sin cuentas · sin rastreo</p>
+    </div>
+
+    <section class="claim-box" aria-labelledby="claimTitle">
+      <h2 id="claimTitle" data-i18n="claimTitle">Pega el mensaje</h2>
+      <form id="claimForm">
+        <label class="sr-only" for="claimInput" data-i18n="inputLabel">El mensaje que te han reenviado</label>
+        <textarea id="claimInput" rows="2" maxlength="400" spellcheck="false" placeholder="Ej.: Los vapeadores solo tienen agua y no hacen daño." data-i18n-placeholder="placeholder"></textarea>
+        <div class="form-row">
+          <span id="charCount" class="tiny" aria-live="polite">0 / 400</span>
+          <button type="submit" class="btn primary" id="checkBtn"><span data-i18n="checkBtn">Comprobar y escribir respuesta</span> <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+      <div class="samples">
+        <span class="samples-label" data-i18n="samplesLabel">Prueba con:</span>
+        <div id="samples"></div>
+      </div>
+    </section>
+
+    <div id="result" class="result" hidden></div>
+
+    <footer class="foot">
+      <p class="microcopy" data-i18n="microcopy">Las respuestas se escriben en tu navegador. No usamos IA generativa ni buscamos en Internet: tu texto se compara con una base de 9 temas revisados y fechados.</p>
+      <nav class="foot-links" aria-label="Información">
+        <a href="metodo.html" data-i18n="navMethod">Método</a>
+        <a href="kit.html" data-i18n="navKit">Kit de aula</a>
+        <a href="evidencia.html" data-i18n="navEvidence">Evidencia</a>
+      </nav>
+      <p class="footer" data-i18n="footer2">Hecho por un estudiante de 15 años en España. Sin anuncios, sin cuentas, sin patrocinadores.</p>
+    </footer>
+  </main>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

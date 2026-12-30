@@ -1,0 +1,31 @@
+✔ the verified index has 9 claims with a source, date and provenance for each (2.7125ms)
+✔ every exact Spanish claim is a clear match to itself (40.4054ms)
+✔ every exact English claim is a clear match to itself (16.7716ms)
+✔ accents, case and punctuation are normalised (2.6876ms)
+✔ a common misspelling still matches the right claim (2.1798ms)
+✔ a paraphrase without the exact phrase still matches (1.3ms)
+✔ true statements that deny a myth are not given the myth verdict (6.1167ms)
+✔ a polite verification question is unwrapped, while a negated question is not called the myth (8.0006ms)
+✔ a single topic keyword returns a near match, not a verdict (1.6323ms)
+✔ an unrelated claim returns unknown rather than guessing (1.5212ms)
+✔ an empty input is not a verdict (0.2707ms)
+✔ self-harm, eating-disorder and emergency language is out of scope (0.4628ms)
+✔ the input is bounded before matching (0.2185ms)
+✔ every claim gets three distinct authored replies per language (0.8187ms)
+✔ the authored replies use no chat-template boilerplate (0.6272ms)
+✔ unknown and safe replies are bilingual and never claim a verdict (0.2638ms)
+✔ crisis resources contain the official Spanish lines in both languages (0.4684ms)
+✔ help links are https and no source URL repeats inside a claim (0.3505ms)
+✔ health endpoint reports 9 verified claims and the index date (128.8098ms)
+✔ the Spanish-first app shell is served with a strict CSP (3047.9197ms)
+✔ the app modules and claims data are served to the browser (3048.9819ms)
+✔ unknown routes return 404 and unsupported methods 405 (11.1152ms)
+✔ method and kit pages are served (3017.4698ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9606.1463

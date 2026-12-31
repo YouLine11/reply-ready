@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-28T14:35:58.784Z",
-  "url": "http://127.0.0.1:49189",
+  "at": "2026-12-30T23:52:30.537Z",
+  "url": "http://127.0.0.1:64628",
   "checks": [
     {
       "name": "landing opens on the product, not a hero",
@@ -140,7 +140,7 @@
     {
       "name": "mobile layout has no horizontal overflow",
       "pass": true,
-      "detail": "375 vs 390"
+      "detail": "390 vs 390"
     },
     {
       "name": "mobile first paint still shows a checked example",

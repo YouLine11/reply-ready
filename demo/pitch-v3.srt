@@ -1,0 +1,88 @@
+1
+00:00:00,250 --> 00:00:05,000
+This just landed in your family chat: vapes are just water.
+What do you send back?
+
+2
+00:00:05,500 --> 00:00:09,500
+Reply Ready opens on a checked claim,
+with the reply already written.
+
+3
+00:00:09,500 --> 00:00:16,060
+Suave. Corta. Directa. Gentle, short, direct.
+Same facts, same source, different tone.
+
+4
+00:00:16,720 --> 00:00:21,930
+Copy it, ready to paste. The sources are open,
+with dates and provenance.
+
+5
+00:00:22,500 --> 00:00:27,200
+Tap EN. The same card, in English:
+the claim, the reply, the sources.
+
+6
+00:00:27,200 --> 00:00:31,260
+A bilingual tool for a bilingual classroom.
+
+7
+00:00:31,400 --> 00:00:37,000
+Unknown claim: no verdict.
+A safe reply asks for the source.
+
+8
+00:00:37,000 --> 00:00:42,750
+Crisis language stops the tool and shows 112 and 024.
+
+9
+00:00:43,300 --> 00:00:49,000
+The classroom kit: a 15-minute lesson
+a teacher can run tomorrow.
+
+10
+00:00:49,000 --> 00:00:55,000
+One real claim, on students' own phones.
+Write, compare tone, name one check.
+
+11
+00:00:55,000 --> 00:01:00,270
+No accounts. No student data.
+It reaches students through teachers, not an app store.
+
+12
+00:01:00,700 --> 00:01:09,500
+9 dated claims. 54 hand-written replies.
+23 Node tests, 33 browser checks — all passing.
+
+13
+00:01:09,500 --> 00:01:15,410
+But the classroom pilot is n = 0,
+and there is no runtime language model.
+
+14
+00:01:15,900 --> 00:01:24,400
+Two peer-reviewed findings. Civil correction was linked to success
+and better relationships; uncivil correction to worse.
+
+15
+00:01:24,400 --> 00:01:31,000
+Social corrections lowered belief in false news —
+but could also lower belief in true news when misapplied.
+
+16
+00:01:32,100 --> 00:01:39,850
+Adapted from the Debunking Handbook:
+fact first, myth once, source and date, room for the person.
+
+17
+00:01:40,300 --> 00:01:46,500
+No reenvíes el bulo. Responde.
+Three replies. One source. No guessing.
+
+18
+00:01:46,500 --> 00:01:52,920
+Live at reply-ready.surge.sh.
+Synthetic voice, real product.
+
